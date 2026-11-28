@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TWT",
+    "WMW",
+    "TWT"
+  ],
+  "key": {
+    "T": {
+      "item": "electromod:transistor"
+    },
+    "W": {
+      "item": "electromod:wire"
+    },
+    "M": {
+      "item": "electromod:microchip"
+    }
+  },
+  "result": {
+    "id": "electromod:stabilizer",
+    "count": 1
+  }
+}

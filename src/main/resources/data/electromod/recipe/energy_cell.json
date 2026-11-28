@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IWI",
+    "ICI",
+    "IWI"
+  ],
+  "key": {
+    "I": {
+      "item": "electromod:electro_ingot"
+    },
+    "W": {
+      "item": "electromod:wire"
+    },
+    "C": {
+      "item": "electromod:electro_crystal"
+    }
+  },
+  "result": {
+    "id": "electromod:energy_cell",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "electromod:microchip"
+    },
+    {
+      "item": "electromod:wire"
+    },
+    {
+      "item": "electromod:wire"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "result": {
+    "id": "electromod:transistor",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["III", "CSC", "III"],
+  "key": {
+    "I": { "item": "electromod:electro_ingot" },
+    "C": { "item": "electromod:electro_crystal" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "id": "electromod:electric_pickaxe", "count": 1 }
+}

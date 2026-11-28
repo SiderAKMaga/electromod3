@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    " M ",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "electromod:electro_ingot"
+    },
+    "M": {
+      "item": "electromod:microchip"
+    }
+  },
+  "result": {
+    "id": "electromod:microchip",
+    "count": 2
+  }
+}

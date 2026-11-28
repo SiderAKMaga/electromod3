@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "electromod",
+  "version": "${version}",
+  "name": "Electro Mod",
+  "description": "Электро-руда, электро-инструменты, пушка и тараканы",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.electromod.ElectroMod"],
+    "client": ["com.electromod.client.ElectroModClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}

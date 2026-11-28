@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PSP",
+    "NEN",
+    "ITI"
+  ],
+  "key": {
+    "P": {
+      "item": "electromod:plasma_crystal"
+    },
+    "S": {
+      "item": "electromod:stabilizer"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "E": {
+      "item": "electromod:energy_cell"
+    },
+    "I": {
+      "item": "electromod:electro_ingot"
+    },
+    "T": {
+      "item": "electromod:transistor"
+    }
+  },
+  "result": {
+    "id": "electromod:electric_gun",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "electromod:electric_pickaxe",
+    "electromod:electric_axe",
+    "electromod:electric_shovel",
+    "electromod:electric_sword"
+  ]
+}
