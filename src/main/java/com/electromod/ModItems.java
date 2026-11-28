@@ -33,7 +33,7 @@ public class ModItems {
     // Алмазный меч = 7 урона, наш = 10.5 (+50%)
     public static final Item ELECTRIC_SWORD = registerItem("electric_sword",
             new ElectricSwordItem(MAT, new Item.Settings()
-                    .attributeModifiers(SwordItem.createAttributeModifiers(MAT, 6.5F, -2.4F))));
+                    .attributeModifiers(SwordItem.createAttributeModifiers(MAT, 7, -2.4F))));
     public static final Item ELECTRIC_GUN = registerItem("electric_gun",
             new ElectricGunItem(new Item.Settings().maxCount(1).rarity(Rarity.EPIC)));
 
